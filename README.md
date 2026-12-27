@@ -18,7 +18,7 @@
 
 the source of **[tenzies.ashwin.co.in](https://tenzies.ashwin.co.in)**, a dice game. roll ten dice, hold the ones that match, and keep rolling the rest until all ten show the same number. fewer rolls is better.
 
-this is a rebuild of my first version. the game is the same; the dice, the table, the feel and everything around them are new.
+this is a rebuild of my first version. the game is the same; the dice, the table and everything around them are new.
 
 ## how it plays
 
